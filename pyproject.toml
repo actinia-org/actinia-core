@@ -59,7 +59,7 @@ dependencies = [
     "python-dateutil",
     "pyproj>=3.6.1",
     "requests>=2.20.0",
-    "rq==3.0.1",
+    "rq==3.1.0",
     "geopandas",
     "rasterio==1.5.2",
     "pystac==1.16.1",
